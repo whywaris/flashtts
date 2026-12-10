@@ -1,26 +1,3 @@
-import type { Metadata } from 'next';
-import VsComparisonTemplate from '@/components/vs/VsComparisonTemplate';
-import { wellsaidData } from '@/data/comparisons/wellsaid';
-
-export const metadata: Metadata = {
-  title: wellsaidData.metaTitle,
-  description: wellsaidData.metaDescription,
-  openGraph: {
-    title: wellsaidData.metaTitle,
-    description: wellsaidData.metaDescription,
-    url: `https://www.flashtts.com/vs/${wellsaidData.slug}`,
-    type: 'website',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: wellsaidData.metaTitle,
-    description: wellsaidData.metaDescription,
-  },
-  alternates: {
-    canonical: `https://www.flashtts.com/vs/${wellsaidData.slug}`,
-  },
-};
-
-export default function WellSaidComparisonPage() {
-  return <VsComparisonTemplate data={wellsaidData} />;
-}
+import VerifiedComparison from '@/components/vs/VerifiedComparison';
+export const metadata={title:"FlashTTS vs WellSaid Labs — Pricing and Usage",description:"Compare FlashTTS and WellSaid Labs pricing, billing units and voiceover workflow requirements.",alternates:{canonical:'https://www.flashtts.com/vs/wellsaid'}};
+export default function Page(){return <VerifiedComparison slug="wellsaid"/>;}
