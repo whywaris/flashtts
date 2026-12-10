@@ -32,6 +32,7 @@ export default function Footer() {
               <li><Link href="/audiobook" className="text-[14px] text-slate-600 hover:text-[#E8522A] transition-colors">Audiobooks</Link></li>
               <li><Link href="/tools" className="text-[14px] text-slate-600 hover:text-[#E8522A] transition-colors">Tools</Link></li>
               <li><Link href="/pricing" className="text-[14px] text-slate-600 hover:text-[#E8522A] transition-colors">Pricing</Link></li>
+              <li><Link href="/editorial-policy" className="text-[14px] text-slate-600 hover:text-[#E8522A]">Editorial Policy</Link></li>
               <li><Link href="/blog" className="text-[14px] text-slate-600 hover:text-[#E8522A] transition-colors">Blog & Guides</Link></li>
             </ul>
           </div>
