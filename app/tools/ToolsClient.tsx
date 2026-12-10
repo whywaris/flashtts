@@ -28,7 +28,7 @@ export default function ToolsClient() {
 
   // Tool 1: Word to Audio Duration State
   const [scriptText, setScriptText] = useState(
-    "Stop paying thousands of dollars for voice actors. Generate studio-quality, human-like voiceovers in seconds with FlashTTS. Built specifically for YouTube creators, podcasters, and publishers who release new content every single day."
+    "Welcome to our voiceover planner. Paste a sample narration here, adjust the pace and compare the estimated spoken duration with your video or podcast target. Include pauses when planning the final edit."
   );
   const [wpm, setWpm] = useState<number>(150); // 130 slow, 150 normal, 175 fast
   const [copied, setCopied] = useState(false);
@@ -225,7 +225,7 @@ export default function ToolsClient() {
                     </div>
 
                     <div className="p-4 rounded-xl bg-white/5 border border-white/10 mb-6 text-xs text-slate-300 leading-relaxed">
-                      💡 <strong>FlashTTS Advantage:</strong> In FlashTTS, this script requires ~{charCount} credits. On our $9 Starter plan (200,000 characters), you can generate this script over <strong className="text-white">{charCount > 0 ? Math.floor(200000 / charCount) : 0} times</strong>!
+                      <strong>Planning note:</strong> This script contains {charCount} characters, including spaces. Character-based billing depends on the plan and actual metering rules. Review the current pricing before estimating cost.
                     </div>
                   </div>
 
@@ -257,7 +257,7 @@ export default function ToolsClient() {
                   Script Length by Platform Target
                 </h2>
                 <p className="text-sm text-slate-600 leading-relaxed">
-                  Recommended word counts, speech tempos, and pacing strategies for maximum retention across video and audio formats.
+                  Illustrative planning ranges based on duration × words per minute. Actual pacing depends on the speaker, pauses, and editing; these are not platform rules or retention guarantees.
                 </p>
               </div>
 
@@ -400,6 +400,32 @@ export default function ToolsClient() {
         </div>
       </section>
 
+      <section className="px-4 sm:px-6 pb-20 bg-[#F0EDE8]" aria-labelledby="method-title">
+        <div className="max-w-[1100px] mx-auto">
+          <h2 id="method-title" className="font-['Syne'] font-extrabold text-3xl text-slate-900 mb-5">How these calculators work</h2>
+          <div className="grid lg:grid-cols-2 gap-5">
+            <article className="bg-white rounded-2xl p-6 border border-black/10">
+              <h3 className="font-bold text-xl mb-3">Word-to-audio duration: method and example</h3>
+              <p className="text-slate-600 text-sm leading-relaxed mb-3">We count whitespace-separated words in your input. Estimated seconds = word count ÷ words per minute × 60. For example, 750 words at 150 WPM is about five minutes, before extra pauses.</p>
+              <p className="text-slate-600 text-sm leading-relaxed">Pick 130 WPM for a slower starting estimate, 150 WPM for a conversational estimate, or 175 WPM for faster delivery. Numbers, abbreviations, non-space-separated languages, music, pauses and pronunciation changes can affect the result. This calculator does not analyze synthesized speech.</p>
+            </article>
+            <article className="bg-white rounded-2xl p-6 border border-black/10">
+              <h3 className="font-bold text-xl mb-3">Audio file size: method and example</h3>
+              <p className="text-slate-600 text-sm leading-relaxed mb-3">For constant-bitrate MP3, approximate bytes = seconds × (bitrate in kilobits/second × 1,000 ÷ 8). A five-minute 192 kbps file is approximately 6.87 MiB.</p>
+              <p className="text-slate-600 text-sm leading-relaxed">The WAV option assumes uncompressed mono PCM, 16-bit, 44.1 kHz: bytes = seconds × 44,100 × 1 channel × 2 bytes/sample. Actual downloads may differ because of metadata, headers, variable bitrates, stereo channels or other export settings. The on-screen “MB” figures use 1,048,576 bytes per unit (technically MiB).</p>
+            </article>
+            <article className="bg-white rounded-2xl p-6 border border-black/10">
+              <h3 className="font-bold text-xl mb-3">Practical workflow for a video</h3>
+              <ol className="list-decimal pl-5 text-slate-600 text-sm leading-7"><li>Write a draft in plain language, with short sentences.</li><li>Use the duration tab to estimate your script against your target runtime.</li><li>Reserve time for titles, transitions and deliberate pauses.</li><li>Choose an output format based on your editing workflow.</li><li>Generate and listen to the complete file before publication.</li></ol>
+            </article>
+            <article className="bg-white rounded-2xl p-6 border border-black/10">
+              <h3 className="font-bold text-xl mb-3">Frequently asked questions</h3>
+              <dl className="text-slate-600 text-sm leading-relaxed space-y-3"><div><dt className="font-bold text-slate-900">Does this tool upload my script?</dt><dd>These calculations run in your browser. Pasting text into this planner does not trigger an audio-generation request.</dd></div><div><dt className="font-bold text-slate-900">Why is my finished audio longer?</dt><dd>Speech has pauses, variable cadence and word pronunciations that a word-count estimate cannot predict.</dd></div><div><dt className="font-bold text-slate-900">Can a 320 kbps MP3 always improve sound?</dt><dd>No. A higher output bitrate cannot recover quality missing in the source audio.</dd></div></dl>
+            </article>
+          </div>
+          <p className="text-sm text-slate-500 mt-6">Related reading: <Link className="underline text-[#E8522A]" href="/blog">voiceover production guides</Link> and <Link className="underline text-[#E8522A]" href="/pricing">current pricing</Link>.</p>
+        </div>
+      </section>
       {/* ── FOOTER CALLOUT ── */}
       <section className="py-20 px-4 sm:px-6 bg-white border-t border-black/5">
         <div className="max-w-[900px] mx-auto text-center">
@@ -410,7 +436,7 @@ export default function ToolsClient() {
             Turn Your Words Into Studio Voiceovers Today
           </h2>
           <p className="text-slate-600 text-base max-w-[620px] mx-auto mb-8 leading-relaxed">
-            Stop estimating and start publishing. FlashTTS gives you 10x more characters than ElevenLabs at half the price, with instant voice cloning included.
+            Use these free estimators before creating audio. Once generated, listen for natural pacing, pronunciation errors and awkward pauses before publishing.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
