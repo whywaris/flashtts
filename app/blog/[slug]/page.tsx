@@ -12,7 +12,6 @@ import ShareButtons from '../../components/blog/ShareButtons';
 import { renderBlogHtml } from '@/lib/blog-parser';
 import { 
   Clock, Calendar, User, 
-  Github, 
   Zap, ChevronRight
 } from 'lucide-react';
 
@@ -32,6 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: post.meta_title || post.title,
     description: post.meta_description || post.excerpt,
+    alternates: { canonical: `https://www.flashtts.com/blog/${slug}` },
     openGraph: {
       title: post.meta_title || post.title,
       description: post.meta_description || post.excerpt,
@@ -42,14 +42,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 }
 
 // --- Sub-components ---
-
-function SocialIcon({ href, icon: IconComponent }: { href: string, icon: any }) {
-  return (
-    <Link href={href} className="p-2.5 rounded-lg bg-[#faf8f3] border border-[rgba(10,10,15,0.1)] text-[#6b6878] hover:text-[#ff4d1c] hover:border-[#ff4d1c] transition-all">
-      <IconComponent size={14} />
-    </Link>
-  );
-}
 
 const GRADIENTS = [
   'linear-gradient(135deg, #ff4d1c 0%, #ff8c42 100%)',
@@ -101,6 +93,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   });
 
   const fullUrl = `https://www.flashtts.com/blog/${slug}`;
+  const authorName = typeof post.author_name === 'string' && post.author_name.trim() ? post.author_name.trim() : 'FlashTTS Editorial Team';
+  const authorInitials = authorName.split(/\s+/).slice(0, 2).map((part: string) => part.charAt(0).toUpperCase()).join('');
 
   return (
     <div className="bg-[#faf8f3] text-[#0a0a0f] font-['Geist',sans-serif] selection:bg-[#ff4d1c] selection:text-white min-h-screen">
@@ -117,12 +111,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             "headline": post.title,
             "description": post.excerpt,
             "image": post.cover_image || "https://www.flashtts.com/og-image.png",
-            "datePublished": post.published_at,
+            "datePublished": post.published_at || post.created_at,
             "dateModified": post.updated_at,
             "author": {
               "@type": "Person",
-              "name": "Avis Littel",
-              "jobTitle": "Founder & Lead Engineer",
+              "name": authorName,
               "url": "https://www.flashtts.com/about"
             },
             "publisher": {
@@ -166,12 +159,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <div className="flex flex-wrap items-center justify-between gap-6 py-6 border-y border-[rgba(10,10,15,0.08)]">
             <div className="flex items-center gap-4">
               <div className="w-10 h-10 rounded-full bg-[#E8522A] text-white flex items-center justify-center font-black text-xs shadow-md shadow-[#E8522A]/20">
-                AL
+                {authorInitials}
               </div>
               <div className="flex flex-col">
                 <div className="flex items-center gap-2">
-                  <span className="text-sm font-black text-[#0a0a0f]">Avis Littel</span>
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#E8522A] bg-[#E8522A]/10 px-2 py-0.5 rounded-full">Founder</span>
+                  <span className="text-sm font-black text-[#0a0a0f]">{authorName}</span>
                 </div>
                 <div className="flex items-center gap-4 text-[11px] font-bold text-[rgba(10,10,15,0.4)] uppercase tracking-wider">
                   <span className="flex items-center gap-1.5"><Calendar size={13} strokeWidth={2.5} className="text-[#ff4d1c]" /> {publishDate}</span>
@@ -217,38 +209,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 <div dangerouslySetInnerHTML={{ __html: renderBlogHtml(post.content || '') }} />
               </article>
 
-              {/* Author Bio Box (E-E-A-T) */}
-              <div className="mt-14 p-6 sm:p-8 bg-white rounded-2xl border border-[rgba(10,10,15,0.08)] shadow-sm">
-                <div className="flex flex-col sm:flex-row items-center sm:items-start gap-5">
-                  <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#E8522A] to-[#ff7347] flex items-center justify-center text-white font-['Syne'] font-extrabold text-xl shadow-lg shadow-[#E8522A]/20 shrink-0">
-                    AL
-                  </div>
-                  <div className="flex-1 text-center sm:text-left">
-                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
-                      <div>
-                        <h4 className="font-['Syne'] font-extrabold text-lg text-[#0a0a0f]">
-                          Avis Littel
-                        </h4>
-                        <p className="text-xs font-bold text-[#E8522A] uppercase tracking-wider">
-                          Founder & Lead Audio Engineer
-                        </p>
-                      </div>
-                      <Link 
-                        href="/about" 
-                        className="text-xs font-bold text-slate-500 hover:text-[#E8522A] transition-colors"
-                      >
-                        About the Founder →
-                      </Link>
-                    </div>
-                    <p className="text-sm text-[#6b6878] leading-relaxed mb-4">
-                      Avis is a speech synthesis engineer and audio systems architect with 8+ years developing neural TTS pipelines, voice cloning models, and low-latency audio processing. He writes about neural voice synthesis, text-to-speech technology, and audio engineering.
-                    </p>
-                    <div className="flex items-center justify-center sm:justify-start gap-2.5">
-                      <SocialIcon href="https://github.com/flashtts" icon={Github} />
-                    </div>
-                  </div>
-                </div>
-              </div>
+              <section aria-label="Article attribution and review" className="mt-14 p-6 sm:p-8 bg-white rounded-2xl border border-[rgba(10,10,15,0.08)]">
+                <h2 className="font-bold text-lg mb-2">About this article</h2>
+                <p className="text-sm text-[#6b6878] leading-relaxed">Written by {authorName}. This guide is informational; availability, prices and licensing terms can change. Check official product documentation for your use case and <Link href="/contact" className="underline text-[#E8522A]">contact our team</Link> to report an error or request a correction.</p>
+                <p className="text-sm text-[#6b6878] leading-relaxed mt-3">FlashTTS publishes and sells text-to-speech services. Product mentions may therefore reflect our own commercial interest. We aim to distinguish planning estimates and opinions from independently tested results.</p>
+              </section>
 
               {/* Related Posts Section */}
               {relatedPosts && relatedPosts.length > 0 && (
