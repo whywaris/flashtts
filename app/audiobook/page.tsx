@@ -3,13 +3,13 @@ import AudiobookClient from './AudiobookClient';
 
 export const metadata: Metadata = {
   title: 'AI Audiobook Generator | Create Studio Audiobooks for Audible & ACX | FlashTTS',
-  description: 'Convert full-length manuscripts, novels, and guides into studio-quality audiobooks. Automated ACX mastering, multi-voice character casting, and royalty-free commercial rights.',
+  description: 'Convert full-length manuscripts, novels, and guides into studio-quality audiobooks. Explore narration workflows and check distribution and licensing requirements.',
   alternates: {
     canonical: 'https://www.flashtts.com/audiobook',
   },
   openGraph: {
     title: 'FlashTTS Audiobook Studio - Turn Manuscripts into Studio Audiobooks',
-    description: 'Convert full-length novels into master-grade audiobooks. 100% Audible & ACX compliant with multi-voice character casting.',
+    description: 'Convert full-length novels into master-grade audiobooks. Check distributor requirements with multi-voice character casting.',
     url: 'https://www.flashtts.com/audiobook',
     type: 'website',
     images: [
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'FlashTTS Audiobook Studio | AI Audiobook Generator',
-    description: 'Convert full-length manuscripts into studio audiobooks in hours. 100% ACX and Audible compliant.',
+    description: 'Convert full-length manuscripts into studio audiobooks in hours. Check current distributor requirements.',
     images: ['/og-image.png'],
   },
 };

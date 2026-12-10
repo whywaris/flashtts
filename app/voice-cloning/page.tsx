@@ -7,9 +7,9 @@ import VoiceCloneTrial from '@/components/VoiceCloneTrial';
 import homeStyles from '../page.module.css';
 
 export const metadata: Metadata = {
-  title: 'AI Voice Cloning - Clone Any Voice in Seconds | FlashTTS',
+  title: 'AI Voice Cloning - Clone an Authorized Voice | FlashTTS',
   description:
-    'Clone any voice instantly with FlashTTS AI voice cloning. Create a perfect digital replica of your voice for TTS, podcasts, audiobooks & content creation. Free to start - no signup required.',
+    'Clone an authorized voice with FlashTTS AI voice cloning. Create a synthetic version of your voice for TTS, podcasts, audiobooks & content creation. Free to start - no signup required.',
   keywords: [
     'ai voice cloning', 'voice cloning', 'voice cloning ai', 'free voice cloning',
     'ai voice cloning free', 'best ai voice cloning', 'instant voice cloning',
@@ -20,15 +20,15 @@ export const metadata: Metadata = {
     'ai voice cloning online free', 'voice cloning free ai',
   ].join(', '),
   openGraph: {
-    title: 'AI Voice Cloning - Clone Any Voice in Seconds | FlashTTS',
-    description: 'Clone any voice instantly with FlashTTS. Record 30 seconds - no signup required.',
+    title: 'AI Voice Cloning - Clone an Authorized Voice | FlashTTS',
+    description: 'Clone an authorized voice with FlashTTS. Record 30 seconds - no signup required.',
     type: 'website',
     url: 'https://www.flashtts.com/voice-cloning',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AI Voice Cloning - Clone Any Voice | FlashTTS',
-    description: 'Clone any voice in seconds with AI. Free - no signup required.',
+    title: 'AI Voice Cloning - Clone an Authorized Voice | FlashTTS',
+    description: 'Clone an authorized voice with AI. Free - no signup required.',
   },
   alternates: {
     canonical: 'https://www.flashtts.com/voice-cloning',
@@ -146,6 +146,7 @@ export default function VoiceCloningPage() {
         </div>
       </section>
 
+      <section className="max-w-4xl mx-auto px-6 py-16 space-y-4 text-slate-700 leading-7"><h2 className="text-3xl font-bold text-slate-900">Prepare an authorized voice recording</h2><p>Use your own voice or obtain explicit permission from the speaker. Record in a quiet room with consistent microphone distance, without background music or overlapping voices.</p><p>A clone may mispronounce words or differ from the original speaker. Do not use it to impersonate someone or imply an endorsement. Review the voice cloning policy.</p><p><Link href="/tools" className="underline">Audio planning tools</Link> · <Link href="/tools/tts-cost-calculator" className="underline">Cost calculator</Link> · <Link href="/editorial-policy" className="underline">Editorial policy</Link></p></section>
       <Footer />
     </div>
   );

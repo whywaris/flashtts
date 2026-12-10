@@ -8,36 +8,44 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://www.flashtts.com'
 
   const staticRoutes: MetadataRoute.Sitemap = [
-    { url: `${baseUrl}`, lastModified: new Date(), changeFrequency: 'weekly', priority: 1.0 },
-    { url: `${baseUrl}/text-to-speech`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${baseUrl}/voice-cloning`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${baseUrl}/audiobook`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${baseUrl}/pricing`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${baseUrl}/tools`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/about`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/contact`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/blog`, lastModified: new Date(), changeFrequency: 'daily', priority: 0.8 },
-    { url: `${baseUrl}/privacy`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.4 },
-    { url: `${baseUrl}/terms`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.4 },
-    { url: `${baseUrl}/refund`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.4 },
-    { url: `${baseUrl}/voice-cloning-policy`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.4 },
+    { url: `${baseUrl}`, changeFrequency: 'weekly', priority: 1.0 },
+    { url: `${baseUrl}/text-to-speech`, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/voice-cloning`, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/audiobook`, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/pricing`, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/tools`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/about`, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/contact`, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/blog`, changeFrequency: 'daily', priority: 0.8 },
+    { url: `${baseUrl}/privacy`, changeFrequency: 'monthly', priority: 0.4 },
+    { url: `${baseUrl}/terms`, changeFrequency: 'monthly', priority: 0.4 },
+    { url: `${baseUrl}/refund`, changeFrequency: 'monthly', priority: 0.4 },
+    { url: `${baseUrl}/voice-cloning-policy`, changeFrequency: 'monthly', priority: 0.4 },
+    { url: `${baseUrl}/editorial-policy` },
+    { url: `${baseUrl}/tools/tts-cost-calculator` },
+    { url: `${baseUrl}/tools/words-to-audio` },
+    { url: `${baseUrl}/tools/audio-file-size-calculator` },
+    { url: `${baseUrl}/tools/voiceover-script-calculator` },
+    { url: `${baseUrl}/tools/tts-character-counter` },
+    { url: `${baseUrl}/tools/audiobook-length-calculator` },
+    { url: `${baseUrl}/tools/audio-bitrate-calculator` },
     // Comparison Pages
-    { url: `${baseUrl}/vs`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/vs/elevenlabs`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/vs/murf`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/vs/speechify`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/vs/lovo`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/vs/wellsaid`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/vs/naturalreader`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/vs/cartesia`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/vs/fish-audio`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/vs`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/vs/elevenlabs`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/vs/murf`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/vs/speechify`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/vs/lovo`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/vs/wellsaid`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/vs/naturalreader`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/vs/cartesia`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/vs/fish-audio`, changeFrequency: 'weekly', priority: 0.8 },
     // Regional Indic Language Pages
-    { url: `${baseUrl}/text-to-speech/hindi`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${baseUrl}/text-to-speech/punjabi`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${baseUrl}/text-to-speech/marathi`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/text-to-speech/gujarati`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/text-to-speech/kannada`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/text-to-speech/malayalam`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/text-to-speech/hindi`, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/text-to-speech/punjabi`, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/text-to-speech/marathi`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/text-to-speech/gujarati`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/text-to-speech/kannada`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/text-to-speech/malayalam`, changeFrequency: 'weekly', priority: 0.8 },
   ]
 
   let blogRoutes: MetadataRoute.Sitemap = []
@@ -49,7 +57,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       const { data: posts, error } = await supabase
         .from('blog_posts')
         .select('slug, published_at, updated_at')
-        .or('status.eq.published,is_published.eq.true')
+        .eq('status', 'published')
 
       if (error) {
         console.error('Error fetching blog posts for sitemap:', error)
@@ -62,7 +70,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
               ? new Date(post.updated_at)
               : post.published_at
               ? new Date(post.published_at)
-              : new Date()
+              : undefined
 
             return {
               url: `${baseUrl}/blog/${cleanSlug}`,

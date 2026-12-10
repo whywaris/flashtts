@@ -234,7 +234,7 @@ export default function AboutClient() {
               { 
                 icon: <Shield size={32} />, 
                 title: "Your Voice. Your Rights.", 
-                text: "Every audio you generate on FlashTTS is yours. Full commercial rights on all paid plans. No royalties. No restrictions. No fine print.",
+                text: "Every audio you generate on FlashTTS is yours. Full commercial rights on all paid plans. Check applicable plan terms, licensing restrictions and third-party rights before publishing.",
                 color: "text-blue-500",
                 bg: "bg-blue-50",
                 border: "border-blue-200"
@@ -289,8 +289,8 @@ export default function AboutClient() {
               },
               {
                 label: "The Build",
-                title: "19 languages. 1,000+ voices.",
-                text: "We built voice generation across 19 languages, added voice cloning, audiobook studio, and a voice library with over 1,000 professionally recorded voices."
+                title: "Text to speech, voice cloning and audiobook tools.",
+                text: "The product brings together voice generation, voice cloning and an audiobook workflow in one workspace."
               },
               {
                 label: "Today",
@@ -325,10 +325,10 @@ export default function AboutClient() {
         <div className="max-w-[1200px] mx-auto px-4">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
-              { n: "29+", l: "Global Languages" },
-              { n: "44.1kHz", l: "Studio Master Audio" },
-              { n: "<0.8s", l: "Generation Latency" },
-              { n: "100%", l: "Commercial Rights" }
+              { n: "TTS", l: "Voice Generation" },
+              { n: "MP3", l: "Audio Downloads" },
+              { n: "Tools", l: "Creator Calculators" },
+              { n: "Help", l: "Creator Resources" }
             ].map((s, i) => (
               <div key={i} className="text-center">
                 <div className="font-['Syne'] font-extrabold text-[32px] md:text-[40px] text-slate-900 mb-1 leading-none">
@@ -401,7 +401,7 @@ export default function AboutClient() {
                 </div>
 
                 <p className="text-[15px] text-slate-600 leading-relaxed mb-6 font-medium">
-                  Avis is a speech synthesis engineer and audio systems architect with 8+ years of experience in neural TTS pipelines, voice cloning models, and low-latency audio processing. After spending thousands of dollars on restrictive legacy voice APIs that kept running out of credits mid-project, he founded FlashTTS to provide creators with 10x more voice generation capacity, unmetered cloning, and honest pricing.
+                  FlashTTS provides text-to-speech and creator audio workflows. For questions about the team, authorship, pricing, or technical capabilities, please contact us through our support page.
                 </p>
 
                 <div className="flex flex-wrap items-center justify-center md:justify-start gap-2 pt-4 border-t border-slate-100 text-xs font-semibold text-slate-600">

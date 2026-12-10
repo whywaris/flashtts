@@ -1,27 +1,3 @@
-import type { Metadata } from 'next';
-import VsComparisonTemplate from '@/components/vs/VsComparisonTemplate';
-import { cartesiaData } from '@/data/comparisons/cartesia';
-
-export const metadata: Metadata = {
-  title: cartesiaData.metaTitle,
-  description: cartesiaData.metaDescription,
-  openGraph: {
-    title: cartesiaData.metaTitle,
-    description: cartesiaData.metaDescription,
-    url: `https://www.flashtts.com/vs/${cartesiaData.slug}`,
-    type: 'website',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: cartesiaData.metaTitle,
-    description: cartesiaData.metaDescription,
-  },
-  alternates: {
-    canonical: `https://www.flashtts.com/vs/${cartesiaData.slug}`,
-  },
-};
-
-export default function CartesiaComparisonPage() {
-  return <VsComparisonTemplate data={cartesiaData} />;
-}
-
+import VerifiedComparison from '@/components/vs/VerifiedComparison';
+export const metadata={title:"FlashTTS vs Cartesia — Pricing and Usage",description:"Compare FlashTTS and Cartesia pricing, billing units and voiceover workflow requirements.",alternates:{canonical:'https://www.flashtts.com/vs/cartesia'}};
+export default function Page(){return <VerifiedComparison slug="cartesia"/>;}

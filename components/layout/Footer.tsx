@@ -19,7 +19,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-[14px] text-slate-500 leading-relaxed max-w-[320px]">
-              Stop paying for voice actors. Generate studio-quality audio in seconds. Built for creators who publish daily.
+              Create voiceovers, plan spoken audio and explore text-to-speech workflows. Review final audio and applicable usage rights before publishing.
             </p>
           </div>
 
@@ -32,7 +32,8 @@ export default function Footer() {
               <li><Link href="/audiobook" className="text-[14px] text-slate-600 hover:text-[#E8522A] transition-colors">Audiobooks</Link></li>
               <li><Link href="/tools" className="text-[14px] text-slate-600 hover:text-[#E8522A] transition-colors">Tools</Link></li>
               <li><Link href="/pricing" className="text-[14px] text-slate-600 hover:text-[#E8522A] transition-colors">Pricing</Link></li>
-              <li><Link href="/blog" className="text-[14px] text-slate-600 hover:text-[#E8522A] transition-colors">Blog</Link></li>
+              <li><Link href="/editorial-policy" className="text-[14px] text-slate-600 hover:text-[#E8522A]">Editorial Policy</Link></li>
+              <li><Link href="/blog" className="text-[14px] text-slate-600 hover:text-[#E8522A] transition-colors">Blog & Guides</Link></li>
             </ul>
           </div>
 

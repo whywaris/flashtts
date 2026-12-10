@@ -632,6 +632,7 @@ export default function AudiobookClient() {
         </div>
       </section>
 
+      <section className="max-w-4xl mx-auto px-6 py-16 space-y-4 text-slate-700 leading-7"><h2 className="text-3xl font-bold text-slate-900">Prepare your manuscript for narration</h2><p>Separate chapters, remove page numbers and running headers, and create a pronunciation list for names. Generate a short chapter excerpt before committing to the entire manuscript.</p><p>Listen for continuity across chapters, check file format and loudness against your distributor’s current requirements, and confirm that synthetic narration is accepted. Export settings alone do not guarantee acceptance.</p><p><Link href="/tools" className="underline">Audio planning tools</Link> · <Link href="/tools/tts-cost-calculator" className="underline">Cost calculator</Link> · <Link href="/editorial-policy" className="underline">Editorial policy</Link></p></section>
       <Footer />
     </div>
   );

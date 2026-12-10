@@ -7,12 +7,12 @@ import "./globals.css";
 export const metadata: Metadata = {
   // ── Primary Title ──
   title: {
-    default: 'FlashTTS - AI Voice Generator | 10x More Credits Than ElevenLabs',
+    default: 'FlashTTS - AI Text to Speech and Voiceover Tools',
     template: '%s | FlashTTS'
   },
 
   // ── Meta Description ──
-  description: 'Generate studio-quality AI voices in 19 languages. 10x more credits than ElevenLabs at half the price. Voice cloning, audiobooks & 1,000+ voices. Start free today.',
+  description: 'Create AI voiceovers, explore voice cloning and audiobook workflows, and use free audio planning calculators. Compare options and review your results.',
 
   // ── Keywords ──
   keywords: [
@@ -45,8 +45,8 @@ export const metadata: Metadata = {
     type: 'website',
     url: 'https://www.flashtts.com',
     siteName: 'FlashTTS',
-    title: 'FlashTTS - AI Voice Generator | 10x More Credits Than ElevenLabs',
-    description: 'Generate studio-quality AI voices in 19 languages. 10x more credits than ElevenLabs at half the price. Voice cloning, audiobooks & 1,000+ voices. Start free today.',
+    title: 'FlashTTS - AI Text to Speech and Voiceover Tools',
+    description: 'Explore text-to-speech, voice cloning, audiobook creation and free audio planning tools. Review your results before publishing.',
     images: [
       {
         url: '/og-image.png',
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: '@flashtts',
     creator: '@flashtts',
-    title: 'FlashTTS - AI Voice Generator | More Credits, Half the Price',
+    title: 'FlashTTS - AI Voice and Voiceover Tools',
     description: 'Generate studio-quality AI voices in 19 languages. 10x more credits than ElevenLabs at half the price. Start free today.',
     images: ['/og-image.png'],
   },
@@ -105,7 +105,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <head>
         {/* Google AdSense - Only loads on public marketing / informational routes */}
-        <GoogleAdSense publisherId="ca-pub-9051515195236723" />
+        <GoogleAdSense publisherId={process.env.NEXT_PUBLIC_ADSENSE_PUBLISHER_ID || 'ca-pub-9051515195236723'} />
         {process.env.NEXT_PUBLIC_COOKIEYES_ID && (
           <Script
             id="cookieyes"

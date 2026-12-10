@@ -27,46 +27,13 @@ const staggerContainer = {
 
 // ── FAQs ──
 const FAQS = [
-  {
-    q: 'Do I get full commercial rights to the audio?',
-    a: 'Yes - every generation on paid plans includes 100% royalty-free commercial rights. Use it on YouTube, TikTok, Podcasts, client work, or paid ads without ever paying royalties or worrying about copyright strikes.'
-  },
-  {
-    q: 'How does FlashTTS compare to ElevenLabs?',
-    a: 'FlashTTS is designed for high-volume creators. On entry-level tiers, FlashTTS Starter provides 200,000 characters for $9/month ($0.045 per 1,000 chars), whereas ElevenLabs Starter offers 30,000 characters for $6/month ($0.20 per 1,000 chars) as of 2026 published pricing - giving creators up to 6.6x more character capacity per dollar.'
-  },
-  {
-    q: 'Can I clone my own voice exactly?',
-    a: 'Absolutely. Upload a clean 10-30 second audio sample of your voice and our engine creates an ultra-realistic clone. You can then generate thousands of words in your exact voice - instantly, without ever recording again.'
-  },
-  {
-    q: 'Can I monetize YouTube and TikTok videos with FlashTTS audio?',
-    a: 'Yes. All generations on paid plans include 100% royalty-free commercial rights. Both YouTube and TikTok allow monetization of videos using AI-generated voiceovers as long as your content is original and complies with platform community guidelines. Following YouTube’s synthetic media disclosure policy, creators can simply check the realistic altered/synthetic audio box in Creator Studio during upload.'
-  },
-  {
-    q: 'What happens when I run out of credits?',
-    a: 'Unlike other platforms, we give you generous monthly character allocations so running out mid-project is rare. If you do hit your limit, you can upgrade your plan or top up anytime, and new credits are available immediately.'
-  },
-  {
-    q: 'Which languages are supported?',
-    a: 'FlashTTS supports 29+ languages including English, Hindi, Punjabi, Marathi, Gujarati, Spanish, French, German, Japanese, Korean, Arabic, Urdu, Portuguese, Italian, Dutch, and more - with native-sounding voices and accents for each.'
-  },
-  {
-    q: 'Can I use FlashTTS for audiobooks?',
-    a: 'Yes - FlashTTS has a dedicated Audiobook Studio. Paste your entire manuscript, auto-detect chapters, select a voice, and generate a complete audiobook in MP3 or WAV format compliant with ACX/Audible standards.'
-  },
-  {
-    q: 'Why is this better than hiring a voice actor?',
-    a: 'Speed, cost, and flexibility. A professional voice actor charges $50-150+ per finished minute and takes 3-7 days to deliver. FlashTTS generates studio-quality audio in under 15 seconds for a fraction of the cost - and you can make unlimited retakes instantly.'
-  },
-  {
-    q: 'Is there a free plan?',
-    a: 'Yes - FlashTTS offers a free plan with 10,000 characters per month. No credit card required. You can test voices, generate real audio, and explore the platform before committing to any paid plan.'
-  },
-  {
-    q: 'What happens if I need to change my script later?',
-    a: 'Just paste your updated script and regenerate - no waiting for actors, no scheduling delays, and no extra fees. Your changes are live in seconds.'
-  },
+  {q:'Can I use generated audio commercially?',a:'Commercial-use permissions depend on your plan, the content you submit, third-party rights, and the FlashTTS terms. Check the current pricing and terms before publishing commercially.'},
+  {q:'How do I choose a voice for YouTube?',a:'Test the same short script with multiple voices. Listen for clarity, pronunciation, pacing, and whether the delivery matches your audience.'},
+  {q:'Can I clone someone else’s voice?',a:'Only clone voices with the speaker’s clear authorization. See our Voice Cloning Policy for prohibited impersonation and misuse.'},
+  {q:'How long will my script take to narrate?',a:'Duration depends on word count, speaking pace, punctuation, and pauses. Use our free word-to-audio duration calculator for a planning estimate.'},
+  {q:'Which languages are available?',a:'Available languages and voices can change. Check the voice selector inside FlashTTS for the current supported options.'},
+  {q:'Can I create an audiobook?',a:'FlashTTS includes an audiobook workflow. Review chapter boundaries, pronunciations, pauses, and your distributor’s technical specifications before submitting.'},
+  {q:'Is there a free plan?',a:'A free tier is listed on our pricing page. Check the live plan details for current character allowances and licensing conditions.'},
 ];
 
 // ── Pricing Plans (imported from shared config) ──
@@ -121,14 +88,6 @@ export default function HomePage() {
                 "description": "High-fidelity AI voice generator with generous character limits, instant voice cloning, and dedicated audiobook studio.",
                 "publisher": {
                   "@id": "https://www.flashtts.com/#organization"
-                },
-                "potentialAction": {
-                  "@type": "SearchAction",
-                  "target": {
-                    "@type": "EntryPoint",
-                    "urlTemplate": "https://www.flashtts.com/search?q={search_term_string}"
-                  },
-                  "query-input": "required name=search_term_string"
                 }
               },
               {
@@ -142,10 +101,6 @@ export default function HomePage() {
                   "width": 512,
                   "height": 512
                 },
-                "sameAs": [
-                  "https://twitter.com/flashtts",
-                  "https://www.youtube.com/@flashtts"
-                ],
                 "contactPoint": {
                   "@type": "ContactPoint",
                   "contactType": "customer support",
@@ -159,14 +114,14 @@ export default function HomePage() {
                 "applicationCategory": "MultimediaApplication",
                 "operatingSystem": "Web",
                 "url": "https://www.flashtts.com",
-                "description": "AI voice generator with studio-grade voices in 29+ languages. High-volume character allocations, instant voice cloning, and dedicated audiobook studio.",
+                "description": "Text-to-speech generation, voice cloning and an audiobook workflow for audio creators.",
                 "offers": [
                   {
                     "@type": "Offer",
                     "name": "Free Plan",
                     "price": "0",
                     "priceCurrency": "USD",
-                    "description": "10,000 characters per month, 1 voice clone, commercial use"
+                    "description": "Free-tier voice generation, subject to current plan limits"
                   },
                   {
                     "@type": "Offer",
@@ -200,48 +155,11 @@ export default function HomePage() {
                 "featureList": [
                   "AI Voice Generation",
                   "Voice Cloning",
-                  "29+ Languages Supported",
+                  "Voice Library",
                   "Studio Quality Voices",
                   "Dedicated Audiobook Studio",
-                  "Royalty-Free Commercial Rights Included",
+                  "Commercial terms vary by plan",
                   "No Watermarks on Paid Plans"
-                ]
-              },
-              {
-                "@type": "FAQPage",
-                "mainEntity": [
-                  {
-                    "@type": "Question",
-                    "name": "Do I get full commercial rights to the audio?",
-                    "acceptedAnswer": {
-                      "@type": "Answer",
-                      "text": "Yes - every generation on paid plans includes 100% royalty-free commercial rights."
-                    }
-                  },
-                  {
-                    "@type": "Question",
-                    "name": "How does FlashTTS compare to ElevenLabs?",
-                    "acceptedAnswer": {
-                      "@type": "Answer",
-                      "text": "FlashTTS provides up to 6.6x more character capacity per dollar on Starter tiers (200,000 characters for $9/month vs ElevenLabs 30,000 characters for $6/month based on 2026 published pricing)."
-                    }
-                  },
-                  {
-                    "@type": "Question",
-                    "name": "Can I clone my own voice?",
-                    "acceptedAnswer": {
-                      "@type": "Answer",
-                      "text": "Yes. Upload a 10-30 second audio sample and generate unlimited content in your exact voice."
-                    }
-                  },
-                  {
-                    "@type": "Question",
-                    "name": "Is there a free plan?",
-                    "acceptedAnswer": {
-                      "@type": "Answer",
-                      "text": "Yes. FlashTTS offers a free plan with 10,000 characters per month. No credit card required."
-                    }
-                  }
                 ]
               }
             ]
@@ -281,15 +199,15 @@ export default function HomePage() {
             <motion.div variants={fadeUp} className="mt-12 flex flex-wrap items-center justify-center gap-3">
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/90 border border-[#e2dfdb] text-[13px] font-semibold text-slate-700 shadow-sm">
                 <CheckCircle2 size={15} className="text-emerald-500 shrink-0" />
-                100% Royalty-Free Commercial Rights
+                Commercial rights on eligible plans
               </span>
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/90 border border-[#e2dfdb] text-[13px] font-semibold text-slate-700 shadow-sm">
                 <Zap size={15} className="text-[#E8522A] shrink-0" fill="currentColor" />
-                44.1kHz Studio Master Audio
+                Downloadable audio formats
               </span>
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/90 border border-[#e2dfdb] text-[13px] font-semibold text-slate-700 shadow-sm">
                 <Shield size={15} className="text-blue-500 shrink-0" />
-                29+ Global Languages Supported
+                Browse supported voices and languages
               </span>
             </motion.div>
 
@@ -327,7 +245,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               { i: <Coins size={32} />, color: 'text-emerald-500', bg: 'bg-emerald-50', border: 'border-emerald-200', title: 'Save $1,000s on Actors', desc: "Stop paying $50+ per minute of audio. Generate unlimited scripts for pennies without negotiating contracts or begging for retakes." },
-              { i: <Clock size={32} />, color: 'text-[#E8522A]', bg: 'bg-[#E8522A]/10', border: 'border-[#E8522A]/20', title: 'Zero Editing Required', desc: "Our models natively insert the correct emotional pacing, breaths, and pauses. Paste your script and download a flawless MP3 instantly." },
+              { i: <Clock size={32} />, color: 'text-[#E8522A]', bg: 'bg-[#E8522A]/10', border: 'border-[#E8522A]/20', title: 'More control over your workflow', desc: "Generate a first draft, then listen back for pronunciation, pacing and pauses before publishing." },
               { i: <Shield size={32} />, color: 'text-blue-500', bg: 'bg-blue-50', border: 'border-blue-200', title: '100% Commercial Safe', desc: "Never worry about copyright strikes. Every generation comes cleanly packed with absolute corporate royalty-free commercial clearances." },
             ].map((b, i) => (
               <motion.div key={i} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={{ hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0, transition: { delay: i * 0.15, duration: 0.5 } } }} className="bg-white rounded-[24px] p-8 lg:p-10 border border-[#e2dfdb] hover:border-[#E8522A] hover:shadow-xl transition-all duration-300 group">
@@ -354,7 +272,7 @@ export default function HomePage() {
             <div className="flex flex-col gap-10">
               {[
                 { n: '1', t: 'Paste your core script', d: 'Drop in your text. We automatically handle the pacing formatting.' },
-                { n: '2', t: 'Select your voice avatar', d: 'Choose from 29+ high-end studio voices or clone your exact voice natively within the browser.' },
+                { n: '2', t: 'Select your voice avatar', d: 'Choose a voice from the library, or clone a voice you are authorized to use.' },
                 { n: '3', t: 'Export and Publish', d: 'Hit generate and pull a fully mixed, master-quality MP3 absolutely instantly.' }
               ].map((s, i) => (
                 <div key={i} className="flex gap-6 items-start">
@@ -370,7 +288,7 @@ export default function HomePage() {
 
           <div className="flex-1 w-full max-w-[600px] flex justify-center lg:justify-end">
             <div className="w-full bg-slate-800/50 p-6 rounded-[24px] border border-slate-700/50 backdrop-blur-xl shadow-2xl relative">
-              <div className="absolute -top-4 -right-4 bg-[#E8522A] text-white px-4 py-1.5 rounded-full font-bold text-[12px] shadow-lg rotate-6">Ready in 0.8s</div>
+              <div className="absolute -top-4 -right-4 bg-[#E8522A] text-white px-4 py-1.5 rounded-full font-bold text-[12px] shadow-lg rotate-6">Preview your workflow</div>
               <div className="h-6 w-full flex items-center gap-2 mb-6 border-b border-slate-700/50 pb-4">
                 <div className="w-3 h-3 rounded-full bg-red-400"></div>
                 <div className="w-3 h-3 rounded-full bg-amber-400"></div>
@@ -415,11 +333,11 @@ export default function HomePage() {
                   Faceless & Short-Form Video
                 </h3>
                 <p className="text-[14px] text-slate-600 leading-relaxed">
-                  Generate broadcast-quality voiceovers for YouTube Shorts, Reels, and explainer channels with custom cadence, emotional pacing, and full commercial monetization rights.
+                  Generate voiceovers for YouTube Shorts, Reels, and explainer channels with custom cadence, emotional pacing, and commercial usage subject to plan terms.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-[#e2dfdb]/70 text-xs font-semibold text-[#E8522A]">
-                Full Commercial Rights Included →
+                Review commercial-use terms →
               </div>
             </div>
 
@@ -466,11 +384,11 @@ export default function HomePage() {
                   Multi-Language Localization
                 </h3>
                 <p className="text-[14px] text-slate-600 leading-relaxed">
-                  Expand global reach with native voices in 29+ languages, including Hindi, Punjabi, Urdu, Spanish, French, and Japanese, with native phonetics and regional accents.
+                  Expand global reach with voices in multiple languages, including Hindi, Punjabi, Urdu, Spanish, French, and Japanese, with native phonetics and regional accents.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-[#e2dfdb]/70 text-xs font-semibold text-amber-600">
-                29+ Native Regional Voices →
+                Explore Regional Voices →
               </div>
             </div>
           </div>
@@ -569,6 +487,21 @@ export default function HomePage() {
               See All Plans & Compare Features <ArrowRight size={16} />
             </Link>
           </div>
+        </div>
+      </section>
+
+      <section className="py-16 px-4 sm:px-6 bg-white border-y border-[#e2dfdb]">
+        <div className="max-w-[1100px] mx-auto">
+          <h2 className="font-['Syne'] text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">Plan and review your next voiceover</h2>
+          <p className="text-slate-600 max-w-[780px] leading-relaxed mb-8">A reliable recording starts with a clear script. Estimate narration time, budget the audio file size and review the final take before uploading. These resources explain the assumptions as well as the results.</p>
+          <div className="grid md:grid-cols-3 gap-5">
+            {[{title:'Estimate script duration',desc:'Paste your script and choose a speaking pace; includes a calculation and limitations.',href:'/tools'},{title:'Plan audio exports',desc:'Compare MP3 bitrates with an uncompressed WAV estimate, including file-size assumptions.',href:'/tools'},{title:'Read practical guides',desc:'Learn about pacing, narration workflows and what to check before publishing.',href:'/blog'}].map(item => (
+              <Link key={item.title} href={item.href} className="block rounded-2xl bg-[#faf8f5] border border-[#e2dfdb] p-6 hover:border-[#E8522A] transition-colors">
+                <h3 className="font-bold text-slate-900 text-lg mb-2">{item.title}</h3><p className="text-sm text-slate-600 leading-relaxed mb-4">{item.desc}</p><span className="text-[#E8522A] text-sm font-semibold">Explore resource →</span>
+              </Link>
+            ))}
+          </div>
+          <p className="text-sm text-slate-500 mt-8">Audio quality varies by voice, input language and script. Always review generated output and check the <Link href="/terms" className="underline">terms</Link> and <Link href="/voice-cloning-policy" className="underline">consent policy</Link>.</p>
         </div>
       </section>
 
