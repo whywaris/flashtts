@@ -455,7 +455,7 @@ export default function ToolsClient() {
         </div>
       </section>
 
-      <Footer />
+      <section className="max-w-4xl mx-auto px-6 py-12"><h2 className="text-2xl font-bold mb-3">Plan your monthly narration budget</h2><p className="mb-4">Estimate script volume, generation attempts and subscription cost using your own plan limits.</p><Link className="underline text-[#E8522A]" href="/tools/tts-cost-calculator">Open the text to speech cost calculator</Link></section><Footer />
     </div>
   );
 }
