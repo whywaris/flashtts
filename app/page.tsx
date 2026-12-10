@@ -88,14 +88,6 @@ export default function HomePage() {
                 "description": "High-fidelity AI voice generator with generous character limits, instant voice cloning, and dedicated audiobook studio.",
                 "publisher": {
                   "@id": "https://www.flashtts.com/#organization"
-                },
-                "potentialAction": {
-                  "@type": "SearchAction",
-                  "target": {
-                    "@type": "EntryPoint",
-                    "urlTemplate": "https://www.flashtts.com/search?q={search_term_string}"
-                  },
-                  "query-input": "required name=search_term_string"
                 }
               },
               {
@@ -109,10 +101,6 @@ export default function HomePage() {
                   "width": 512,
                   "height": 512
                 },
-                "sameAs": [
-                  "https://twitter.com/flashtts",
-                  "https://www.youtube.com/@flashtts"
-                ],
                 "contactPoint": {
                   "@type": "ContactPoint",
                   "contactType": "customer support",
@@ -345,7 +333,7 @@ export default function HomePage() {
                   Faceless & Short-Form Video
                 </h3>
                 <p className="text-[14px] text-slate-600 leading-relaxed">
-                  Generate broadcast-quality voiceovers for YouTube Shorts, Reels, and explainer channels with custom cadence, emotional pacing, and commercial usage subject to plan terms.
+                  Generate voiceovers for YouTube Shorts, Reels, and explainer channels with custom cadence, emotional pacing, and commercial usage subject to plan terms.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-[#e2dfdb]/70 text-xs font-semibold text-[#E8522A]">
@@ -396,7 +384,7 @@ export default function HomePage() {
                   Multi-Language Localization
                 </h3>
                 <p className="text-[14px] text-slate-600 leading-relaxed">
-                  Expand global reach with native voices in multiple languages, including Hindi, Punjabi, Urdu, Spanish, French, and Japanese, with native phonetics and regional accents.
+                  Expand global reach with voices in multiple languages, including Hindi, Punjabi, Urdu, Spanish, French, and Japanese, with native phonetics and regional accents.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-[#e2dfdb]/70 text-xs font-semibold text-amber-600">
