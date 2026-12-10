@@ -84,6 +84,7 @@ export default function VsComparisonTemplate({ data }: Props) {
       />
 
       <Navbar />
+      <section className="max-w-4xl mx-auto px-6 pt-8 text-sm leading-6 text-slate-700"><p><strong>Commercial disclosure:</strong> FlashTTS publishes this comparison and sells its own service. The figures below are not independently verified live quotes or listening-test results. Confirm current prices and licensing with each provider.</p><p className="mt-2">For a fair comparison, use the same script and language, compare monthly allowances and per-request limits, and listen for pronunciation and pacing. See our <Link href="/editorial-policy" className="underline">editorial policy</Link> and <Link href="/tools/tts-cost-calculator" className="underline">cost calculator</Link>.</p></section>
 
       {/* ── 1. HERO ── */}
       <section className="pt-20 pb-20 lg:pt-32 lg:pb-32 px-4 sm:px-6">
@@ -459,8 +460,7 @@ export default function VsComparisonTemplate({ data }: Props) {
         <p>
           Disclaimer: ElevenLabs, Murf AI, Speechify, LOVO, WellSaid Labs, NaturalReader, Cartesia, and Fish Audio are trademarks
           of their respective owners. FlashTTS is an independent platform and is not affiliated with,
-          sponsored by, or endorsed by any of these companies. Comparison data is gathered from
-          publicly available information as of 2026.
+          sponsored by, or endorsed by any of these companies. Pricing and feature information may be outdated; verify it directly with each provider.
         </p>
       </div>
 
