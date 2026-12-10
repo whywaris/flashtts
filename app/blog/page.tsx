@@ -7,7 +7,8 @@ export const revalidate = 0
 
 export const metadata = {
   title: 'FlashTTS Blog',
-  description: 'Latest insights, guides, and tutorials on AI text-to-speech from the FlashTTS team.',
+  description: 'Practical guides on text-to-speech, voiceover planning and audiobook production, including methods and limitations.',
+  alternates: { canonical: 'https://www.flashtts.com/blog' },
 }
 
 export default async function BlogPage() {
@@ -57,7 +58,7 @@ export default async function BlogPage() {
               FlashTTS Blog
             </h1>
             <p style={{ fontSize: '18px', color: '#6b6878', maxWidth: '500px', margin: '0 auto' }}>
-              Tips, tutorials and news from the FlashTTS team
+              Practical text-to-speech tutorials, narration planning tips and creator workflows. We explain assumptions and encourage you to verify voice quality with your own listening tests.
             </p>
           </div>
 
@@ -98,7 +99,7 @@ export default async function BlogPage() {
                     {posts[0].excerpt || posts[0].content?.replace(/<[^>]*>/g, '').slice(0, 200)}
                   </p>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '16px', fontSize: '13px', color: 'rgba(10,10,15,0.4)', marginBottom: '20px' }}>
-                    <span>{posts[0].author_name || 'Avis Littel'}</span>
+                    <span>{posts[0].author_name || 'FlashTTS Editorial Team'}</span>
                     <span>•</span>
                     <span>{formatDate(posts[0].published_at || posts[0].created_at)}</span>
                     <span>•</span>
