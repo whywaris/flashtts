@@ -22,10 +22,10 @@ const staggerContainer = {
 };
 
 const FAQS = [
-  { q: 'Is this Text to Speech generator really free to use?', a: 'Yes! You can generate audio using our unauthenticated demo above absolutely free. For unlimited generations and full commercial rights, you can sign up for our platform seamlessly.' },
-  { q: 'How many languages does the TTS support?', a: 'FlashTTS natively embeds over 29+ languages and 100+ unique accents globally. From US English to native Japanese, the pacing and dialect are absolutely perfect.' },
+  { q: 'Is this Text to Speech generator really free to use?', a: 'Yes! You can generate audio using our unauthenticated demo above absolutely free. Signed-in plans have separate usage limits and licensing terms.' },
+  { q: 'How many languages does the TTS support?', a: 'Check the current voice selector for supported languages and accents. Pronunciation varies by voice and script.' },
   { q: 'Can I export the generated speech into an MP3?', a: 'Absolutely. All generations output dynamically into highest-fidelity 320kbps MP3 format natively supported and instantly downloadable down to your mobile or desktop device.' },
-  { q: 'Is there a character limit on generated voiceovers?', a: 'Guest users are limited to 250 characters per demo generation. Logged-in premium users can generate scripts running all the way out to 3,000,000 characters without crashing.' }
+  { q: 'Is there a character limit on generated voiceovers?', a: 'Guest users are limited to 250 characters per demo generation. Signed-in users have per-generation and monthly limits listed on the pricing page.' }
 ];
 
 export default function TextToSpeechPage() {
@@ -216,6 +216,7 @@ export default function TextToSpeechPage() {
          </div>
       </section>
 
+      <section className="max-w-4xl mx-auto px-6 py-16 space-y-4 text-slate-700 leading-7"><h2 className="text-3xl font-bold text-slate-900">Prepare a script for speech</h2><p>Break long sentences into shorter phrases. Write unfamiliar abbreviations as you want them spoken. Test names, numbers and punctuation on a short passage before generating a full script.</p><p>Estimate the runtime using the free tools. Listen for mispronunciations and pauses; regenerate only the sections that need changes.</p><p><Link href="/tools" className="underline">Audio planning tools</Link> · <Link href="/tools/tts-cost-calculator" className="underline">Cost calculator</Link> · <Link href="/editorial-policy" className="underline">Editorial policy</Link></p></section>
       <Footer />
     </div>
   );
