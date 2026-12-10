@@ -21,6 +21,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${baseUrl}/terms`, changeFrequency: 'monthly', priority: 0.4 },
     { url: `${baseUrl}/refund`, changeFrequency: 'monthly', priority: 0.4 },
     { url: `${baseUrl}/voice-cloning-policy`, changeFrequency: 'monthly', priority: 0.4 },
+    { url: `${baseUrl}/editorial-policy` },
+    { url: `${baseUrl}/tools/tts-cost-calculator` },
     // Comparison Pages
     { url: `${baseUrl}/vs`, changeFrequency: 'weekly', priority: 0.8 },
     { url: `${baseUrl}/vs/elevenlabs`, changeFrequency: 'weekly', priority: 0.8 },
