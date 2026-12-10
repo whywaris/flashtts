@@ -455,7 +455,7 @@ export default function ToolsClient() {
         </div>
       </section>
 
-      <section className="max-w-4xl mx-auto px-6 py-12"><h2 className="text-2xl font-bold mb-3">Plan your monthly narration budget</h2><p className="mb-4">Estimate script volume, generation attempts and subscription cost using your own plan limits.</p><Link className="underline text-[#E8522A]" href="/tools/tts-cost-calculator">Open the text to speech cost calculator</Link></section><Footer />
+      <section className="max-w-4xl mx-auto px-6 py-12"><h2 className="text-2xl font-bold mb-3">Plan your monthly narration budget</h2><p className="mb-4">Estimate script volume, generation attempts and subscription cost using your own plan limits.</p><Link className="underline text-[#E8522A]" href="/tools/tts-cost-calculator">Open the text to speech cost calculator</Link></section><section className="max-w-4xl mx-auto px-6 py-12"><h2 className="text-2xl font-bold mb-4">Dedicated audio calculators</h2><ul className="grid sm:grid-cols-2 gap-4"><li><Link className="underline" href="/tools/words-to-audio">Words to Audio Duration Calculator</Link></li><li><Link className="underline" href="/tools/audio-file-size-calculator">Audio File Size Calculator</Link></li><li><Link className="underline" href="/tools/voiceover-script-calculator">Voiceover Script Length Planner</Link></li><li><Link className="underline" href="/tools/tts-character-counter">TTS Character Counter</Link></li><li><Link className="underline" href="/tools/audiobook-length-calculator">Audiobook Length Calculator</Link></li><li><Link className="underline" href="/tools/audio-bitrate-calculator">Audio Bitrate Calculator</Link></li></ul></section><Footer />
     </div>
   );
 }
