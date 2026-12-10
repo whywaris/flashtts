@@ -23,6 +23,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${baseUrl}/voice-cloning-policy`, changeFrequency: 'monthly', priority: 0.4 },
     { url: `${baseUrl}/editorial-policy` },
     { url: `${baseUrl}/tools/tts-cost-calculator` },
+    { url: `${baseUrl}/tools/words-to-audio` },
+    { url: `${baseUrl}/tools/audio-file-size-calculator` },
+    { url: `${baseUrl}/tools/voiceover-script-calculator` },
+    { url: `${baseUrl}/tools/tts-character-counter` },
+    { url: `${baseUrl}/tools/audiobook-length-calculator` },
+    { url: `${baseUrl}/tools/audio-bitrate-calculator` },
     // Comparison Pages
     { url: `${baseUrl}/vs`, changeFrequency: 'weekly', priority: 0.8 },
     { url: `${baseUrl}/vs/elevenlabs`, changeFrequency: 'weekly', priority: 0.8 },
