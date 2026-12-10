@@ -409,6 +409,7 @@ export default function PricingPage() {
         </div>
       </section>
 
+      <section className="max-w-4xl mx-auto px-6 py-16 space-y-4 text-slate-700 leading-7"><h2 className="text-3xl font-bold text-slate-900">Estimate your monthly character needs</h2><p>For example, 20 scripts of 5,000 characters with two generation attempts each require approximately 200,000 characters. Monthly allowance is not the same as the maximum characters per request.</p><p>Compare the current plan limits, commercial-use terms and actual metering rules before purchasing. Allow extra capacity for corrections.</p><p><Link href="/tools" className="underline">Audio planning tools</Link> · <Link href="/tools/tts-cost-calculator" className="underline">Cost calculator</Link> · <Link href="/editorial-policy" className="underline">Editorial policy</Link></p></section>
       <Footer />
     </div>
   );
