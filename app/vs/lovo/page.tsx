@@ -1,26 +1,3 @@
-import type { Metadata } from 'next';
-import VsComparisonTemplate from '@/components/vs/VsComparisonTemplate';
-import { lovoData } from '@/data/comparisons/lovo';
-
-export const metadata: Metadata = {
-  title: lovoData.metaTitle,
-  description: lovoData.metaDescription,
-  openGraph: {
-    title: lovoData.metaTitle,
-    description: lovoData.metaDescription,
-    url: `https://www.flashtts.com/vs/${lovoData.slug}`,
-    type: 'website',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: lovoData.metaTitle,
-    description: lovoData.metaDescription,
-  },
-  alternates: {
-    canonical: `https://www.flashtts.com/vs/${lovoData.slug}`,
-  },
-};
-
-export default function LovoComparisonPage() {
-  return <VsComparisonTemplate data={lovoData} />;
-}
+import VerifiedComparison from '@/components/vs/VerifiedComparison';
+export const metadata={title:"FlashTTS vs LOVO AI — Pricing and Usage",description:"Compare FlashTTS and LOVO AI pricing, billing units and voiceover workflow requirements.",alternates:{canonical:'https://www.flashtts.com/vs/lovo'}};
+export default function Page(){return <VerifiedComparison slug="lovo"/>;}
